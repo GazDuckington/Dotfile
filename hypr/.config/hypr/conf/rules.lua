@@ -65,7 +65,7 @@ M.rules = {
 		tile = true,
 	},
 	{
-		match = { class = "^([Ee]quibop)$" },
+		match = { class = "^(dev.vencord.Vesktop)$" },
 		workspace = 5,
 	},
 	{
@@ -80,7 +80,7 @@ M.rules = {
 		opacity = 0.92,
 	},
 	{
-		match = { class = "^(discord|armcord|webcord|equibop)$" },
+		match = { class = "^(dev.vencord.Vesktop)$" },
 		opacity = 0.96,
 	},
 	{
@@ -106,7 +106,7 @@ M.rules = {
 
 	-- SPECIALS
 	{ match = { class = "^(kitty|alacritty)$" }, animation = "slide right" },
-	{ match = { class = "^(firefox|waybar)$" }, no_blur = true },
+	{ match = { class = "^(firefox|waybar)$" },  no_blur = true },
 }
 
 M.setup = function(custom_rules)

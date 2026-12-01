@@ -1,0 +1,10 @@
+# Scratchpad configuration
+# Named scratchpads can launch an application when toggled while empty.
+[[scratchpad]]
+name = "magic"
+layout.mode = "master"
+layout.master.position = "left"
+layout.master.default_width_fraction = 0.7
+hide_when_empty = true
+sticky = false
+modal = true

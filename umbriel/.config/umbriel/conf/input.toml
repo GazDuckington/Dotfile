@@ -10,3 +10,7 @@ numlock_toggle = true
 # [input.touch]
 # enabled = true
 # map_to_output = "eDP-1"
+
+[input.cursor]
+theme = "capitaine-cursors-light"
+size = 24

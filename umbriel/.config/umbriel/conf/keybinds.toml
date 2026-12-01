@@ -8,6 +8,8 @@
 "Mod+D"={action="spawn noctalia msg panel-toggle control-center"}
 "Mod+C"={action="spawn bash -c '~/.local/bin/color_picker.sh'"}
 "Mod+V"={action="spawn noctalia msg panel-toggle clipboard"}
+# "Mod+E"={action="spawn bash -c '~/.local/bin/kitty-launch.sh yazi'"}
+"Mod+E"={action="spawn luciole"}
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
 
 # Media, volume and brightness keys from any input device, routed through the
@@ -31,10 +33,10 @@
 "Mod+K" = "window-focus-up"
 "Mod+L" = "window-focus-right"
 "Mod+F1" = "window-focus-next"
-"Mod+Shift+Left" = "column-move-left"
-"Mod+Shift+Down" = "window-move-down"
-"Mod+Shift+Up" = "window-move-up"
-"Mod+Shift+Right" = "column-move-right"
+"Mod+Shift+H" = "column-move-left"
+"Mod+Shift+J" = "window-move-down"
+"Mod+Shift+K" = "window-move-up"
+"Mod+Shift+L" = "column-move-right"
 
 # Window state and layout
 "Mod+T" = { action = "window-toggle-floating", repeat = false }
@@ -45,6 +47,9 @@
 "Mod+Ctrl+F" = { action = "window-toggle-maximize", repeat = false }
 "Mod+R" = "window-cycle-primary-extent"
 "Mod+Shift+R" = "window-cycle-primary-extent-back"
+# Master <-> stack switch (master is on the left), then focus master
+"Mod+Shift+Space" = { action = "spawn bash -c 'umbriel msg column-move-left; umbriel msg window-focus-left'", repeat = false }
+"Mod+Space" = { action = "spawn bash -c 'umbriel msg column-move-right; umbriel msg window-focus-left'", repeat = false }
 "Mod+Comma" = "window-consume-left"
 "Mod+Period" = "window-consume-right"
 "Mod+Ctrl+Comma" = "window-consume-from-left"
@@ -52,8 +57,8 @@
 # Needs layout.mode = "dwindle".
 # "Mod+Alt+T" = "layout-toggle-split"
 "Mod+W" = { action = "column-toggle-tabbed", repeat = false }
-"Mod+Alt+Right" = "column-focus-tab-next"
-"Mod+Alt+Left" = "column-focus-tab-previous"
+"Mod+Alt+L" = "column-focus-tab-next"
+"Mod+Alt+H" = "column-focus-tab-previous"
 "Mod+WheelUp" = "window-focus-left"
 "Mod+WheelDown" = "window-focus-right"
 "Mod+O" = { action = "overview-toggle", repeat = false }
@@ -84,7 +89,12 @@
 "Mod+Tab" = "workspace-next"
 "Mod+Shift+Tab" = "workspace-previous"
 
+# Screenshot
+"PRINT" =     {action= "spawn noctalia msg screenshot-fullscreen all" }
+"SHIFT+PRINT" =     {action = "spawn noctalia msg screenshot-region" }
+"CTRL+SHIFT+PRINT" =     { action = "spawn noctalia msg screenshot-fullscreen pick" }
+
 # Scratchpad
-"Mod+Shift+S" = { action = "window-move-to-scratchpad", repeat = false }
-"Mod+S" = "scratchpad-toggle"
-"Mod+Ctrl+S" = { action = "window-restore-from-scratchpad", repeat = false }
+"Mod+Shift+S" = { action = "window-move-to-scratchpad magic", repeat = false }
+"Mod+S" = "scratchpad-toggle magic"
+"Mod+Ctrl+S" = { action = "window-restore-from-scratchpad magic", repeat = false }

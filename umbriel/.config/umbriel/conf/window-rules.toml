@@ -6,6 +6,8 @@
 # include overlapping windows behind them, at a GPU cost on every frame that
 # moves anything behind them.
 [[window_rule]]
+default_floating = false
+default_maximize = false
 blur = true
 
 [[window_rule]]
@@ -29,12 +31,6 @@ match.title = "^notificationtoasts_.+_desktop"
 default_position = { x = 0, y = 0, anchor = "bottom_right" }
 default_focused = false
 default_pinned = true
-
-# Named scratchpads can launch an application when toggled while empty.
-[[window_rule]]
-match.app_id = "^kitty$"
-default_scratchpad = "default"
-opacity = 0.8
 
 # Keep game menus inside their window; a focus or workspace keybind releases the pointer.
 # [[window_rule]]
@@ -107,63 +103,45 @@ match.app_id = "^(blueman-manager|xdg-desktop-portal-.*|org.kde.polkit-.*|hyprpo
 # Note: backslash-dot not allowed in TOML; plain "." works fine.
 default_floating = true
 
-[[window_rule]]
-match.title = "^(Steam - Self Updater)$"
-default_floating = true
-
-[[window_rule]]
-match.app_id = "^(firefox|zen|helium|.*-[Bb]rowser.*)$"
-default_floating = true
-
-[[window_rule]]
-match.app_id = "^(com.Streamium|Streamium)"
-default_floating = true
-
-[[window_rule]]
-match.app_id = "^([Bb]eekeeper-studio)$"
-default_floating = true
-
-[[window_rule]]
-match.app_id = "^([Ss]team)$"
-default_floating = true
-
-[[window_rule]]
-match.app_id = "^(ru-turikhay-tlauncher-bootstrap-Bootstrap|[Mm]inecraft.*)$"
-default_floating = true
-
-[[window_rule]]
-match.app_id = "^([Ee]quibop)$"
-default_floating = true
-
-[[window_rule]]
-match.app_id = "^([Ss]team_app_.*|gamescope)$"
-default_floating = true
-
 # Workspace assignments (from Hyprland workspace rules)
 [[window_rule]]
+match.is_scratchpad = false
 match.app_id = "^(firefox|zen|helium|.*-[Bb]rowser.*)$"
 default_workspace = 1
 
 [[window_rule]]
+match.is_scratchpad = false
 match.app_id = "^(com.Streamium|Streamium)"
 default_workspace = 5
 
 [[window_rule]]
+match.is_scratchpad = false
 match.app_id = "^([Bb]eekeeper-studio)$"
 default_workspace = 3
 
 [[window_rule]]
+match.is_scratchpad = false
 match.app_id = "^([Ss]team)$"
 default_workspace = 4
 
 [[window_rule]]
+match.is_scratchpad = false
 match.app_id = "^(ru-turikhay-tlauncher-bootstrap-Bootstrap|[Mm]inecraft.*)$"
 default_workspace = 5
 
 [[window_rule]]
-match.app_id = "^([Ee]quibop)$"
+match.is_scratchpad = false
+match.app_id = "^([Ee]quibop|dev.vencord.Vesktop)$"
 default_workspace = 5
 
 [[window_rule]]
+match.is_scratchpad = false
 match.app_id = "^([Ss]team_app_.*|gamescope)$"
 default_workspace = 10
+
+[[window_rule]]
+match.is_scratchpad = true
+default_floating = false
+blur_optimized = false
+border_color_focused = "#E5C07BFF"
+border_color_unfocused = "#5C4A2AFF"

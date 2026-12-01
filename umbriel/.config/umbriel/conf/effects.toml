@@ -22,3 +22,14 @@
 
 # [effects]
 # border = "pulse"
+[include]
+files = [
+  "/usr/share/umbriel/effects/border/pulse/effect.toml",
+  "/usr/share/umbriel/effects/animation/reveal/effect.toml",
+]
+
+[effects]
+border = "pulse"
+
+[animation.windows_in]
+effect = "reveal"

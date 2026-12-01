@@ -1,7 +1,13 @@
 [layout]
 # mode = "scrolling" # "scrolling", "dwindle", "master", or "stacking".
 mode = "master"
-extent_presets = [0.333, 0.5, 0.667]
+extent_presets = [0.5, 0.667, 0.8]
+
+[layout.master]
+position = "left"
+default_width_fraction = 0.7
+new_on_top = true
+new_becomes_master = false
 
 # What a tiled window's own maximize button does: "column" fills the column,
 # "edges" fills the usable area without struts, gaps, or borders. The

@@ -13,7 +13,14 @@ files = [
     "conf/layer-rules.toml",
     "conf/overview.toml",
     "conf/animation.toml",
+    "conf/scratchpads.toml",
 ]
 
 [include.optional]
 files = []
+
+[environment]
+QT_QPA_PLATFORMTHEME = "qt6ct"
+GTK_THEME = "adw-gtk3-dark"
+XCURSOR_THEME = "capitaine-cursors-light"
+XCURSOR_SIZE = "24"

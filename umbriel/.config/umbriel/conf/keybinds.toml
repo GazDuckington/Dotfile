@@ -8,6 +8,9 @@
 "Mod+D"={action="spawn noctalia msg panel-toggle control-center"}
 "Mod+C"={action="spawn bash -c '~/.local/bin/color_picker.sh'"}
 "Mod+V"={action="spawn noctalia msg panel-toggle clipboard"}
+"Mod+N"={action="spawn noctalia msg panel-toggle control-center notifications"}
+"Mod+B"={action="spawn noctalia msg panel-toggle control-center bluetooth"}
+"Mod+A"={action="spawn noctalia msg panel-toggle control-center calendar"}
 # "Mod+E"={action="spawn bash -c '~/.local/bin/kitty-launch.sh yazi'"}
 "Mod+E"={action="spawn luciole"}
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
@@ -86,8 +89,8 @@
 "Mod+Shift+7" = "window-move-to-workspace 7"
 "Mod+Shift+8" = "window-move-to-workspace 8"
 "Mod+Shift+9" = "window-move-to-workspace 9"
-"Mod+Tab" = "workspace-next"
-"Mod+Shift+Tab" = "workspace-previous"
+"Mod+Tab" = { action = "spawn bash -c '~/.config/umbriel/scripts/next-occupied-workspace'" }
+"Mod+Shift+Tab" = { action = "spawn bash -c '~/.config/umbriel/scripts/next-occupied-workspace previous'" }
 
 # Screenshot
 "PRINT" =     {action= "spawn noctalia msg screenshot-fullscreen all" }

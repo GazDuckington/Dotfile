@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+direction="${1:-next}"
+
+state="$(umbriel workspaces --json)"
+line="$(jq -r '.[] | select(.focused) | "\(.index) \(.output)"' <<<"$state")"
+[[ -n "$line" ]] || exit 0
+read -r current output <<<"$line"
+
+case "$direction" in
+  next)
+    target="$(jq -r --argjson current "$current" --arg output "$output" \
+      '[.[] | select(.output == $output and .occupied and .index > $current) | .index] | min // empty' \
+      <<<"$state")"
+    ;;
+  previous)
+    target="$(jq -r --argjson current "$current" --arg output "$output" \
+      '[.[] | select(.output == $output and .occupied and .index < $current) | .index] | max // empty' \
+      <<<"$state")"
+    ;;
+  *)
+    printf 'usage: %s [next|previous]\n' "${0##*/}" >&2
+    exit 2
+    ;;
+esac
+
+if [[ -n "$target" ]]; then
+  umbriel msg workspace-switch "$target" --output "$output"
+fi

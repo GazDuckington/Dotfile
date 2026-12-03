@@ -83,8 +83,7 @@ vim.pack.add(
 	{ src = "https://github.com/folke/trouble.nvim" },
 	{ src = "https://github.com/folke/snacks.nvim" },
 	{ src = "https://github.com/nvim-treesitter/nvim-treesitter" },
-	{ src = "https://github.com/folke/which-key.nvim" },
-	{ src = "https://github.com/adriankarlen/plugin-view.nvim" }
+	{ src = "https://github.com/folke/which-key.nvim" }
 )
 
 vim.pack.use("nvim-web-devicons", function()
@@ -92,9 +91,9 @@ vim.pack.use("nvim-web-devicons", function()
 end)
 vim.pack.use("plenary.nvim")
 vim.pack.use("opencode.nvim")
-vim.pack.use("plugin-view.nvim", function()
-	require("plugin-view").setup()
-end)
+
+-- Registers :PackFloat / :PackFloat! and exposes require("pack-ui")
+require("pack-ui")
 
 require("settings").setup()
 require("keybinds").setup()

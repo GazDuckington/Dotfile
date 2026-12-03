@@ -31,7 +31,7 @@ local mappings = {
 	{
 		"<leader>mp",
 		function()
-			require("plugin-view").open()
+			require("pack-ui").open()
 		end,
 		desc = "vim packs",
 	},

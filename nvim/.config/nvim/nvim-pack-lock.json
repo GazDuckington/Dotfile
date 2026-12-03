@@ -108,10 +108,6 @@
       "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
-    "plugin-view.nvim": {
-      "rev": "369c80aff5e71b1147f69ecbefa4b46d97f733d2",
-      "src": "https://github.com/adriankarlen/plugin-view.nvim"
-    },
     "promise-async": {
       "rev": "119e8961014c9bfaf1487bf3c2a393d254f337e2",
       "src": "https://github.com/kevinhwang91/promise-async"

@@ -1,4 +1,4 @@
-vim.pack.use("snacks.nvim", function()
+Pack.use("snacks.nvim", function()
 	require("snacks").setup({
 		bigfile = { enabled = true },
 		quickfile = { enabled = true },

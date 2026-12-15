@@ -1,3 +1,3 @@
-vim.pack.use("dropbar.nvim", function()
+Pack.use("dropbar.nvim", function()
 	require("dropbar").setup({})
 end)

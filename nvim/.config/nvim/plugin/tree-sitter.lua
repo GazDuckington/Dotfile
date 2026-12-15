@@ -1,4 +1,4 @@
-vim.pack.use("nvim-treesitter")
+Pack.use("nvim-treesitter")
 
 require("nvim-treesitter").install({
 	"python",

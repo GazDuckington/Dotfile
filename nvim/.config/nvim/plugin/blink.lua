@@ -1,7 +1,7 @@
-vim.pack.use("blink.lib")
-vim.pack.use("blink.cmp")
+Pack.use("blink.lib")
+Pack.use("blink.cmp")
 local cmp = require("blink.cmp")
-cmp.build():wait(60000)
+cmp.build():pwait()
 cmp.setup({
 	enabled = function()
 		return not vim.tbl_contains({ "snacks_picker_input" }, vim.bo.filetype)

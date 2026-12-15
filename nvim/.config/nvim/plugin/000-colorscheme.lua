@@ -1,4 +1,4 @@
-vim.pack.use("catppuccin")
+Pack.use("catppuccin")
 
 local name = function(str)
 	local pattern = "^[^-]+-(.+)$"

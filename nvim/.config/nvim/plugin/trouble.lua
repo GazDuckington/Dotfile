@@ -1,3 +1,3 @@
-vim.pack.use("trouble.nvim", function()
+Pack.use("trouble.nvim", function()
 	require("trouble").setup({})
 end)

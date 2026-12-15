@@ -9,7 +9,9 @@
 local pack_base = vim.fn.stdpath("data") .. "/site/pack"
 local pack_dir = pack_base .. "/core/opt"
 
-function vim.pack.add(...)
+local Pack = {}
+
+function Pack.add(...)
 	vim.fn.mkdir(pack_dir, "p")
 
 	local specs = {}
@@ -43,18 +45,20 @@ function vim.pack.add(...)
 	end
 end
 
-function vim.pack.use(name, setup_fn)
+function Pack.use(name, setup_fn)
 	vim.cmd("packadd " .. name)
 	if setup_fn then
 		setup_fn()
 	end
 end
 
+_G.Pack = Pack
+
 vim.g.mapleader = " "
 vim.g.loaded_netrw = 1
 vim.g.loaded_netrwPlugin = 1
 
-vim.pack.add(
+Pack.add(
 	{ src = "https://github.com/nvim-tree/nvim-web-devicons" },
 	{ src = "https://github.com/nvim-lua/plenary.nvim" },
 	{ src = "https://github.com/catppuccin/nvim" },
@@ -86,11 +90,11 @@ vim.pack.add(
 	{ src = "https://github.com/folke/which-key.nvim" }
 )
 
-vim.pack.use("nvim-web-devicons", function()
+Pack.use("nvim-web-devicons", function()
 	require("nvim-web-devicons").setup()
 end)
-vim.pack.use("plenary.nvim")
-vim.pack.use("opencode.nvim")
+Pack.use("plenary.nvim")
+Pack.use("opencode.nvim")
 
 -- Registers :PackFloat / :PackFloat! and exposes require("pack-ui")
 require("pack-ui")

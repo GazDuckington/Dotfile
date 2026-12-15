@@ -1,4 +1,4 @@
-vim.pack.use("lualine.nvim")
+Pack.use("lualine.nvim")
 
 local line = {
 	function()

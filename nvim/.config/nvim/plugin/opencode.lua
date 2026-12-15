@@ -1,4 +1,4 @@
-vim.pack.use("render-markdown.nvim", function()
+Pack.use("render-markdown.nvim", function()
 	require("render-markdown").setup({
 		anti_conceal = { enabled = false },
 		file_types = { "markdown" },

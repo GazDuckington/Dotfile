@@ -1,4 +1,4 @@
-vim.pack.use("nvim-colorizer.lua", function()
+Pack.use("nvim-colorizer.lua", function()
 	require("colorizer").setup({
 		filetypes = { "*" },
 		user_default_options = {

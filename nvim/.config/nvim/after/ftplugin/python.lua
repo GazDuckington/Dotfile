@@ -1,3 +1,3 @@
-vim.pack.use("venv-selector.nvim", function()
+Pack.use("venv-selector.nvim", function()
 	require("venv-selector").setup()
 end)

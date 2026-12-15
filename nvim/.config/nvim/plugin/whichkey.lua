@@ -1,4 +1,4 @@
-vim.pack.use("which-key.nvim")
+Pack.use("which-key.nvim")
 
 local wk = require("which-key")
 local Snacks = require("snacks")

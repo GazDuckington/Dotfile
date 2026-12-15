@@ -22,3 +22,5 @@ set --export PATH $BUN_INSTALL/bin $PATH
 
 # opencode
 fish_add_path /home/gaz/.opencode/bin
+
+fish_add_path /home/gaz/.spicetify

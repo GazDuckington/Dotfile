@@ -1,18 +1,21 @@
-vim.pack.use("nvim-surround", function()
+Pack.use("nvim-surround", function()
 	require("nvim-surround").setup()
 end)
 
-vim.pack.use("boole.nvim", function()
+Pack.use("boole.nvim", function()
 	require("boole").setup({
 		mappings = {
 			increment = "t",
 			decrement = "T",
 		},
+		allow_caps_additions = {
+			{ "[ x ]", "[  ]" },
+		},
 	})
 end)
 
-vim.pack.use("nvim-ts-context-commentstring")
-vim.pack.use("Comment.nvim", function()
+Pack.use("nvim-ts-context-commentstring")
+Pack.use("Comment.nvim", function()
 	require("Comment").setup({
 		pre_hook = require("ts_context_commentstring.integrations.comment_nvim").create_pre_hook(),
 		toggler = { line = "<C-c>" },
@@ -20,7 +23,7 @@ vim.pack.use("Comment.nvim", function()
 	})
 end)
 
-vim.pack.use("nvim-spider", function()
+Pack.use("nvim-spider", function()
 	require("spider").setup({
 		skipInsignificantPunctuation = false,
 		subwordMovement = true,
@@ -28,19 +31,19 @@ vim.pack.use("nvim-spider", function()
 	})
 end)
 
-vim.pack.use("promise-async")
-vim.pack.use("nvim-ufo", function()
+Pack.use("promise-async")
+Pack.use("nvim-ufo", function()
 	require("ufo").setup({
 		provider_selector = function(bufnr, filetype, buftype)
 			return { "treesitter", "indent" }
 		end,
 	})
 end)
-vim.pack.use("ultimate-autopair.nvim", function()
+Pack.use("ultimate-autopair.nvim", function()
 	require("ultimate-autopair").setup({})
 end)
 
-vim.pack.use("nvim-ts-autotag", function()
+Pack.use("nvim-ts-autotag", function()
 	require("nvim-ts-autotag").setup({
 		opts = {
 			enable_close = true,
@@ -50,6 +53,6 @@ vim.pack.use("nvim-ts-autotag", function()
 	})
 end)
 
-vim.pack.use("todo-comments.nvim", function()
+Pack.use("todo-comments.nvim", function()
 	require("todo-comments").setup()
 end)

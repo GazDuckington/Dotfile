@@ -616,7 +616,7 @@ local function uninstall_current()
 	end
 
 	local prompt = (
-		"Uninstall %s from disk?\n" .. "Remove its vim.pack.add() spec too, or it may reinstall on restart."
+		"Uninstall %s from disk?\n" .. "Remove its Pack.add() spec too, or it may reinstall on restart."
 	):format(name)
 	local choice = vim.fn.confirm(prompt, "&Uninstall\n&Cancel", 2)
 	if choice ~= 1 then
